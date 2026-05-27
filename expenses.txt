@@ -1,0 +1,5 @@
+Food,250,January
+Travel,1200,January
+Shopping,800,February
+Food,300,February
+Bills,1500,March
